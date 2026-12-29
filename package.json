@@ -1,0 +1,1 @@
+{"description":"GoBull.ai waitlist promo entry: main.ts copies POST.json to /output (make.fun program/v1, Node 22).","engines":{"node":">=22"},"name":"mihawk-gobull-promo","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
